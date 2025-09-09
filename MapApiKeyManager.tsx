@@ -20,7 +20,7 @@ interface MapApiKeyManagerProps {
 
 const MAP_API_KEY_STORAGE = 'google-maps-api-key';
 // Demo API key (restricted and rate-limited for demo purposes only)
-const DEMO_API_KEY = 'AIzaSyDat02bOQj5AyIbouq3NMGBJLkhOoIQ74s';
+const DEMO_API_KEY = '  ';
 
 export const MapApiKeyManager: React.FC<MapApiKeyManagerProps> = ({ onKeySet }) => {
   const [isOpen, setIsOpen] = useState(false);
